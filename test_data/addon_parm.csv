@@ -1,0 +1,16 @@
+NewServices|Space|Labor|Supplies|Equipment ( one time cost)|Fee/Visit
+echo|500|3000|200|15000|150
+stress test|600|3500|300|20000|200
+mri|2000|8000|500|500000|600
+x-ray|800|2500|150|50000|80
+ekg|200|1500|100|5000|45
+lab draws|300|2000|400|0|25
+lab tests|400|2500|600|10000|35
+physical therapy visit|400|3000|150|8000|85
+physical therapy assistant visit|300|2000|100|0|60
+dietician visits|200|2800|50|0|75
+counselor|250|3200|30|0|80
+vaccinations (children)|100|1000|50|0|30
+vaccinations (adults)|100|1000|50|0|35
+office procedures (suture wound, cyst removal)|300|2000|200|3000|120
+biopsy|400|2500|300|10000|200
